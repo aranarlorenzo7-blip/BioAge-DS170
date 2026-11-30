@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "scope": "Fresh local headless execution of all 40 code cells in the frozen notebook, omitting only show_bioage_dashboard() invocation from the dashboard cell; display suppressed, model code unmodified.",
+  "notebook_sha256": "252cb5b65e7a3d9a9f3fad5ecaf8607c6a82379084c1789eccc25f3fa25fd0d7",
+  "dataset_sha256": "0aec6767837f21ea4fc125fdcf579736c2ba48954ead0cf6b2d0dc5ab305fb8e",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "ipython": "9.14.0"
+  },
+  "code_cells_completed": 40,
+  "numerical_comparisons": [
+    {
+      "file": "Final_Individual_Predictions.csv",
+      "matched_rows": 4788,
+      "max_absolute_difference": {
+        "Recorded_Age": 0.0,
+        "Predicted_Age": 0.0,
+        "Error": 0.0,
+        "Absolute_Error": 0.0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Final_Performance_Summary.csv",
+      "matched_rows": 18,
+      "max_absolute_difference": {
+        "MAE": 0.0,
+        "RMSE": 0.0,
+        "Bias": 0.0,
+        "R2": 0.0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "Final_Fold_Metrics.csv",
+      "matched_rows": 180,
+      "max_absolute_difference": {
+        "MAE": 0.0,
+        "RMSE": 0.0,
+        "Bias": 0.0,
+        "R2": 0.0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "BioAge_Deployment_Configurations.csv",
+      "matched_rows": 18,
+      "max_absolute_difference": {
+        "Reference_N": 0.0,
+        "k": 0.0,
+        "Inner_CV_MAE": 0.0,
+        "Evaluated_Subsets": 0.0
+      },
+      "status": "PASS"
+    }
+  ],
+  "functional_tests": {
+    "BioAge_Functional_Tests.csv": {
+      "passed": 45,
+      "failed": 0
+    },
+    "BioAge_System_Verification.csv": {
+      "passed": 54,
+      "failed": 0
+    }
+  },
+  "limitations": [
+    "Live Colab browser and callback transport were not exercised.",
+    "Fresh run outputs kept separate; archived search timings were not compared.",
+    "Local test used an already installed environment, not a new virtual environment.",
+    "Portable runner uses the same execution approach as this local audit; syntax and --help were checked, but the packaged CLI was not separately run end to end."
+  ]
+}

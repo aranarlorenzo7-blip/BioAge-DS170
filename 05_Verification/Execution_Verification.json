@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "dataset 399 unique specimen IDs": "PASS",
+    "finite positive predictors and target": "PASS",
+    "no duplicate within-species feature vectors": "PASS",
+    "length relationships": "PASS",
+    "prediction rows and fold metrics": "PASS",
+    "complete specimen-repeat-method grid": "PASS",
+    "recorded ages and species consistent with input": "PASS",
+    "valid k and exhaustive/GBFS search counts": "PASS",
+    "exhaustive inner error no worse than GBFS": "PASS",
+    "all invalid-input cases rejected": "PASS",
+    "nine normal/edge cases": "PASS",
+    "independent outer partition and prediction reconstruction": "PASS",
+    "recomputed all pooled and fold metrics": "PASS",
+    "all notebook cell sources unchanged": "PASS",
+    "all code cells executed without error": "PASS"
+  },
+  "dataset_sha256": "0aec6767837f21ea4fc125fdcf579736c2ba48954ead0cf6b2d0dc5ab305fb8e",
+  "source_notebook_sha256": "10a4f0ec12af82110d7b1beb093385ab4ffaf65dc8127401d0b6b09fbbd6674a",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "caveat": "Mechanical execution and independent output checks; not independent biological validation or evidence of external generalization. AI assistance must be disclosed."
+}

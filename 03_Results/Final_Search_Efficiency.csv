@@ -1,0 +1,7 @@
+Species,Method,Mean_Features,Mean_Subsets,Mean_Search_Time_sec,Mean_Validation_MAE
+Scarus dimidiatus,M4 - KNN + Exhaustive Search,1.7,63.0,0.8783188444999837,0.6999812254650963
+Scarus dimidiatus,M5 - KNN + GBFS,1.7,25.0,0.3476968035999903,0.6999812254650963
+Scarus niger,M4 - KNN + Exhaustive Search,2.2,63.0,1.5554286110000135,0.5115016952812872
+Scarus niger,M5 - KNN + GBFS,2.2,25.0,0.6001807219999933,0.5115016952812872
+Scarus rivulatus,M4 - KNN + Exhaustive Search,1.9,63.0,0.6969720734999783,0.2983247863247863
+Scarus rivulatus,M5 - KNN + GBFS,1.9,25.0,0.2853257827000107,0.2983247863247863

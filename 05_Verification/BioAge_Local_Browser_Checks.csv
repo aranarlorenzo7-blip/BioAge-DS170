@@ -1,0 +1,11 @@
+Case,Status,Environment / detail
+Empty inputs prevent GBFS prediction,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+"Species selection updates profile, photo and clears inputs",Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Load all three reference examples,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Invalid input and anatomical validation,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Out-of-range warning permits prediction,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Method changes required measurements,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Estimate button consumes recorded Python response and displays report,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+CSV download uses prediction output,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Input changes and reset invalidate stale or in-flight results,Passed,Local Chromium with recorded actual Python callback response (no live connection)
+Analytics and About navigation,Passed,Local Chromium with recorded actual Python callback response (no live connection)

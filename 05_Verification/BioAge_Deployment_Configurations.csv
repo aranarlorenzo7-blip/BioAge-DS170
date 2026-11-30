@@ -1,0 +1,19 @@
+Species,Method,Reference_N,Selected_Features,k,Inner_CV_MAE,Evaluated_Subsets
+Scarus dimidiatus,B0 - Median Baseline,116,None,,,0
+Scarus dimidiatus,M1 - Body-only KNN,116,"SL_cm, TL_cm, FW_g",7.0,0.7632221579590001,1
+Scarus dimidiatus,M2 - Otolith-only KNN,116,"OL_mm, OW_mm, OM_g",5.0,1.251641925326136,1
+Scarus dimidiatus,M3 - All-Feature KNN,116,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",7.0,0.89010989010989,1
+Scarus dimidiatus,M4 - KNN + Exhaustive Search,116,"TL_cm, FW_g",5.0,0.7075123706702654,63
+Scarus dimidiatus,M5 - KNN + GBFS,116,"TL_cm, FW_g",5.0,0.7075123706702654,25
+Scarus niger,B0 - Median Baseline,186,None,,,0
+Scarus niger,M1 - Body-only KNN,186,"SL_cm, TL_cm, FW_g",9.0,0.5627240143369175,1
+Scarus niger,M2 - Otolith-only KNN,186,"OL_mm, OW_mm, OM_g",9.0,0.6738351254480287,1
+Scarus niger,M3 - All-Feature KNN,186,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",9.0,0.565710872162485,1
+Scarus niger,M4 - KNN + Exhaustive Search,186,SL_cm,9.0,0.5400238948626045,63
+Scarus niger,M5 - KNN + GBFS,186,SL_cm,9.0,0.5400238948626045,25
+Scarus rivulatus,B0 - Median Baseline,97,None,,,0
+Scarus rivulatus,M1 - Body-only KNN,97,"SL_cm, TL_cm, FW_g",3.0,0.3329124579124579,1
+Scarus rivulatus,M2 - Otolith-only KNN,97,"OL_mm, OW_mm, OM_g",9.0,0.5029461279461279,1
+Scarus rivulatus,M3 - All-Feature KNN,97,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",5.0,0.3700757575757576,1
+Scarus rivulatus,M4 - KNN + Exhaustive Search,97,"SL_cm, OL_mm",3.0,0.32554713804713803,63
+Scarus rivulatus,M5 - KNN + GBFS,97,"SL_cm, OL_mm",3.0,0.32554713804713803,25

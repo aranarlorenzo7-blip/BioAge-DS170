@@ -1,0 +1,10 @@
+# Local caches and private runtime files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+*.pyc
+
+# Reproduced outputs (archived results remain tracked)
+runs/

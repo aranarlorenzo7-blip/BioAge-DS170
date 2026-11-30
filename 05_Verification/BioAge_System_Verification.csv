@@ -1,0 +1,55 @@
+Category,Species,Case,Status,Detail
+Profile and examples,Scarus dimidiatus,"Profile, photo, ranges and held-out metrics",Passed,116 records; observed age 9–23; all 6 metric rows and feature requirements match.
+Profile and examples,Scarus dimidiatus,Three reference examples,Passed,"Youngest, typical and oldest examples match original reference records."
+Prediction and report,Scarus dimidiatus,B0 - Median Baseline,Passed,"Reference age 14; estimated 14.00 y; report, graph and CSV agree."
+Prediction and report,Scarus dimidiatus,M1 - Body-only KNN,Passed,"Reference age 14; estimated 13.71 y; report, graph and CSV agree."
+Prediction and report,Scarus dimidiatus,M2 - Otolith-only KNN,Passed,"Reference age 14; estimated 15.20 y; report, graph and CSV agree."
+Prediction and report,Scarus dimidiatus,M3 - All-Feature KNN,Passed,"Reference age 14; estimated 14.57 y; report, graph and CSV agree."
+Prediction and report,Scarus dimidiatus,M4 - KNN + Exhaustive Search,Passed,"Reference age 14; estimated 13.40 y; report, graph and CSV agree."
+Prediction and report,Scarus dimidiatus,M5 - KNN + GBFS,Passed,"Reference age 14; estimated 13.40 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus dimidiatus,Youngest observed,Passed,"Reference age 9; estimated 9.40 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus dimidiatus,Oldest observed,Passed,"Reference age 23; estimated 21.40 y; report, graph and CSV agree."
+Input validation,Scarus dimidiatus,Missing,Passed,"Required measurements: Standard length (cm), Total length (cm), Fish weight (g), Otolith length (mm), Otolith width (mm), Otolith mass (g)"
+Input validation,Scarus dimidiatus,Negative,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus dimidiatus,Nonnumeric,Passed,Standard length (cm) must be numeric.
+Input validation,Scarus dimidiatus,Infinite,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus dimidiatus,SL >= TL,Passed,Standard length must be smaller than total length.
+Input validation,Scarus dimidiatus,OW >= OL,Passed,Otolith width must be smaller than otolith length.
+Input validation,Scarus dimidiatus,Selected predictors only,Passed,Only selected predictors required; unavailable methods explicitly labelled.
+Input validation,Scarus dimidiatus,Outside observed range,Passed,Outside-range positive input accepted with warning.
+Profile and examples,Scarus niger,"Profile, photo, ranges and held-out metrics",Passed,186 records; observed age 1–9; all 6 metric rows and feature requirements match.
+Profile and examples,Scarus niger,Three reference examples,Passed,"Youngest, typical and oldest examples match original reference records."
+Prediction and report,Scarus niger,B0 - Median Baseline,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Prediction and report,Scarus niger,M1 - Body-only KNN,Passed,"Reference age 4; estimated 4.89 y; report, graph and CSV agree."
+Prediction and report,Scarus niger,M2 - Otolith-only KNN,Passed,"Reference age 4; estimated 4.67 y; report, graph and CSV agree."
+Prediction and report,Scarus niger,M3 - All-Feature KNN,Passed,"Reference age 4; estimated 4.67 y; report, graph and CSV agree."
+Prediction and report,Scarus niger,M4 - KNN + Exhaustive Search,Passed,"Reference age 4; estimated 5.11 y; report, graph and CSV agree."
+Prediction and report,Scarus niger,M5 - KNN + GBFS,Passed,"Reference age 4; estimated 5.11 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus niger,Youngest observed,Passed,"Reference age 1; estimated 2.78 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus niger,Oldest observed,Passed,"Reference age 9; estimated 7.00 y; report, graph and CSV agree."
+Input validation,Scarus niger,Missing,Passed,"Required measurements: Standard length (cm), Total length (cm), Fish weight (g), Otolith length (mm), Otolith width (mm), Otolith mass (g)"
+Input validation,Scarus niger,Negative,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus niger,Nonnumeric,Passed,Standard length (cm) must be numeric.
+Input validation,Scarus niger,Infinite,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus niger,SL >= TL,Passed,Standard length must be smaller than total length.
+Input validation,Scarus niger,OW >= OL,Passed,Otolith width must be smaller than otolith length.
+Input validation,Scarus niger,Selected predictors only,Passed,Only selected predictors required; unavailable methods explicitly labelled.
+Input validation,Scarus niger,Outside observed range,Passed,Outside-range positive input accepted with warning.
+Profile and examples,Scarus rivulatus,"Profile, photo, ranges and held-out metrics",Passed,97 records; observed age 3–8; all 6 metric rows and feature requirements match.
+Profile and examples,Scarus rivulatus,Three reference examples,Passed,"Youngest, typical and oldest examples match original reference records."
+Prediction and report,Scarus rivulatus,B0 - Median Baseline,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Prediction and report,Scarus rivulatus,M1 - Body-only KNN,Passed,"Reference age 4; estimated 4.33 y; report, graph and CSV agree."
+Prediction and report,Scarus rivulatus,M2 - Otolith-only KNN,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Prediction and report,Scarus rivulatus,M3 - All-Feature KNN,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Prediction and report,Scarus rivulatus,M4 - KNN + Exhaustive Search,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Prediction and report,Scarus rivulatus,M5 - KNN + GBFS,Passed,"Reference age 4; estimated 4.00 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus rivulatus,Youngest observed,Passed,"Reference age 3; estimated 3.00 y; report, graph and CSV agree."
+Extreme-age demonstration,Scarus rivulatus,Oldest observed,Passed,"Reference age 8; estimated 7.00 y; report, graph and CSV agree."
+Input validation,Scarus rivulatus,Missing,Passed,"Required measurements: Standard length (cm), Total length (cm), Fish weight (g), Otolith length (mm), Otolith width (mm), Otolith mass (g)"
+Input validation,Scarus rivulatus,Negative,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus rivulatus,Nonnumeric,Passed,Standard length (cm) must be numeric.
+Input validation,Scarus rivulatus,Infinite,Passed,Standard length (cm) must be finite and positive.
+Input validation,Scarus rivulatus,SL >= TL,Passed,Standard length must be smaller than total length.
+Input validation,Scarus rivulatus,OW >= OL,Passed,Otolith width must be smaller than otolith length.
+Input validation,Scarus rivulatus,Selected predictors only,Passed,Only selected predictors required; unavailable methods explicitly labelled.
+Input validation,Scarus rivulatus,Outside observed range,Passed,Outside-range positive input accepted with warning.

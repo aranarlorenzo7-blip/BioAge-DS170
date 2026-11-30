@@ -1,0 +1,7 @@
+Case,Case_Type,Description,Expected,Status,Message
+C10,Failure,Missing query measurement,Reject invalid input,PASSED,Inputs contain missing or infinite values.
+C11,Failure,Infinite query measurement,Reject invalid input,PASSED,Inputs contain missing or infinite values.
+C12,Failure,Incorrect feature dimensions,Reject invalid input,PASSED,Query must match the training feature dimensions.
+C13,Failure,Zero nearest neighbors,Reject invalid input,PASSED,Invalid number of neighbors.
+C14,Failure,k exceeds training size,Reject invalid input,PASSED,Invalid number of neighbors.
+C15,Failure,Mismatched training labels,Reject invalid input,PASSED,Training features and ages must match.

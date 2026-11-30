@@ -1,0 +1,151 @@
+Species,Repeat,Fold,Method,Selected_Features,Number_of_Features,Selected_k,Validation_MAE,Evaluated_Subsets,Search_Time_sec
+Scarus dimidiatus,1,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.8156511350059737,1,0.013854318000085186
+Scarus dimidiatus,1,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,5,1.1918996415770609,1,0.014165937000029771
+Scarus dimidiatus,1,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,7,0.9038402457757296,1,0.013968921000014234
+Scarus dimidiatus,1,1,M4 - KNN + Exhaustive Search,TL_cm,1,3,0.7370370370370368,63,0.8558249660000001
+Scarus dimidiatus,1,1,M5 - KNN + GBFS,TL_cm,1,3,0.7370370370370368,25,0.354399869999952
+Scarus dimidiatus,1,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.6738351254480287,1,0.013487725000004502
+Scarus dimidiatus,1,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,1.2508960573476704,1,0.013378799999941293
+Scarus dimidiatus,1,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.8136200716845879,1,0.014116392999994787
+Scarus dimidiatus,1,2,M4 - KNN + Exhaustive Search,TL_cm,1,3,0.6451612903225806,63,0.8630997579999757
+Scarus dimidiatus,1,2,M5 - KNN + GBFS,TL_cm,1,3,0.6451612903225806,25,0.3427277910000157
+Scarus dimidiatus,1,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,7,0.7403993855606759,1,0.014277545000027203
+Scarus dimidiatus,1,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,5,1.1634408602150534,1,0.014154609999991408
+Scarus dimidiatus,1,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.795698924731183,1,0.013650118999976257
+Scarus dimidiatus,1,3,M4 - KNN + Exhaustive Search,"SL_cm, TL_cm, FW_g, OL_mm",4,5,0.729032258064516,63,0.8547014119999403
+Scarus dimidiatus,1,3,M5 - KNN + GBFS,"SL_cm, TL_cm, FW_g, OL_mm",4,5,0.729032258064516,25,0.336525646000041
+Scarus dimidiatus,1,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.7741935483870969,1,0.014121421000027112
+Scarus dimidiatus,1,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,7,1.1843317972350231,1,0.013908549000007042
+Scarus dimidiatus,1,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,9,0.8912783751493428,1,0.01594312599991099
+Scarus dimidiatus,1,4,M4 - KNN + Exhaustive Search,"TL_cm, FW_g",2,3,0.7491039426523295,63,0.8732518760000403
+Scarus dimidiatus,1,4,M5 - KNN + GBFS,"TL_cm, FW_g",2,3,0.7491039426523295,25,0.36864671799992266
+Scarus dimidiatus,1,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,5,0.7655913978494621,1,0.014048550999973486
+Scarus dimidiatus,1,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,1.1648745519713264,1,0.014059065999958875
+Scarus dimidiatus,1,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.8028673835125447,1,0.014078976000064358
+Scarus dimidiatus,1,5,M4 - KNN + Exhaustive Search,TL_cm,1,5,0.6752688172043008,63,0.895242344000053
+Scarus dimidiatus,1,5,M5 - KNN + GBFS,TL_cm,1,5,0.6752688172043008,25,0.34542323300001954
+Scarus dimidiatus,2,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,5,0.6792831541218637,1,0.014148260000069968
+Scarus dimidiatus,2,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,1.2274790919952212,1,0.014332246999970266
+Scarus dimidiatus,2,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,7,0.8816180235535075,1,0.014240208999922288
+Scarus dimidiatus,2,1,M4 - KNN + Exhaustive Search,TL_cm,1,7,0.6484383000512032,63,0.8531769339999755
+Scarus dimidiatus,2,1,M5 - KNN + GBFS,TL_cm,1,7,0.6484383000512032,25,0.3405447519999143
+Scarus dimidiatus,2,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.7311827956989246,1,0.016153682000094705
+Scarus dimidiatus,2,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,7,1.2657450076804917,1,0.01410031800003253
+Scarus dimidiatus,2,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.7741935483870966,1,0.016037687999983063
+Scarus dimidiatus,2,2,M4 - KNN + Exhaustive Search,"TL_cm, FW_g",2,5,0.6537634408602149,63,0.924329944999954
+Scarus dimidiatus,2,2,M5 - KNN + GBFS,"TL_cm, FW_g",2,5,0.6537634408602149,25,0.3449327189999849
+Scarus dimidiatus,2,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,5,0.8215053763440859,1,0.01504826600000797
+Scarus dimidiatus,2,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,5,1.2559139784946238,1,0.014581051999925876
+Scarus dimidiatus,2,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.89247311827957,1,0.01497077999999874
+Scarus dimidiatus,2,3,M4 - KNN + Exhaustive Search,TL_cm,1,5,0.7892473118279568,63,0.8962541569999303
+Scarus dimidiatus,2,3,M5 - KNN + GBFS,TL_cm,1,5,0.7892473118279568,25,0.3558289530000138
+Scarus dimidiatus,2,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,7,0.7526881720430106,1,0.014813482000022304
+Scarus dimidiatus,2,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,1.161290322580645,1,0.013860426000064763
+Scarus dimidiatus,2,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,7,0.8479262672811059,1,0.014430565999987266
+Scarus dimidiatus,2,4,M4 - KNN + Exhaustive Search,TL_cm,1,7,0.6989247311827955,63,0.8851359129999992
+Scarus dimidiatus,2,4,M5 - KNN + GBFS,TL_cm,1,7,0.6989247311827955,25,0.3464779930000077
+Scarus dimidiatus,2,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.6738351254480285,1,0.01465536399996381
+Scarus dimidiatus,2,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,5,1.0774193548387097,1,0.013474695000013526
+Scarus dimidiatus,2,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.7698924731182796,1,0.014835916000038196
+Scarus dimidiatus,2,5,M4 - KNN + Exhaustive Search,"SL_cm, TL_cm, FW_g",3,3,0.6738351254480285,63,0.8821711399999685
+Scarus dimidiatus,2,5,M5 - KNN + GBFS,"SL_cm, TL_cm, FW_g",3,3,0.6738351254480285,25,0.3414603610000313
+Scarus niger,1,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.573469387755102,1,0.02559109300000273
+Scarus niger,1,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.6797883597883598,1,0.026004215999932967
+Scarus niger,1,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5466213151927438,1,0.02501675799999248
+Scarus niger,1,1,M4 - KNN + Exhaustive Search,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5466213151927438,63,1.5061106880000352
+Scarus niger,1,1,M5 - KNN + GBFS,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5466213151927438,25,0.5823279269999375
+Scarus niger,1,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5153590325018896,1,0.02384749499992722
+Scarus niger,1,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,0.6415419501133787,1,0.02405516900000748
+Scarus niger,1,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,7,0.5673275024295433,1,0.024695582999925136
+Scarus niger,1,2,M4 - KNN + Exhaustive Search,"SL_cm, TL_cm, FW_g",3,9,0.5153590325018896,63,1.4954428060000282
+Scarus niger,1,2,M5 - KNN + GBFS,"SL_cm, TL_cm, FW_g",3,9,0.5153590325018896,25,0.5776726999999937
+Scarus niger,1,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.534225245653817,1,0.025817774999950416
+Scarus niger,1,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.6786243386243386,1,0.02498517999993055
+Scarus niger,1,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,9,0.5633862433862433,1,0.02480208400004358
+Scarus niger,1,3,M4 - KNN + Exhaustive Search,"SL_cm, FW_g, OL_mm",3,3,0.5122902494331066,63,1.4874517040000228
+Scarus niger,1,3,M5 - KNN + GBFS,"SL_cm, FW_g, OL_mm",3,3,0.5122902494331066,25,0.5752316560000281
+Scarus niger,1,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5586092214663643,1,0.024527390000002924
+Scarus niger,1,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.7077097505668934,1,0.024023188999990452
+Scarus niger,1,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.562766439909297,1,0.02515896199997769
+Scarus niger,1,4,M4 - KNN + Exhaustive Search,SL_cm,1,5,0.5336326530612245,63,1.550093167
+Scarus niger,1,4,M5 - KNN + GBFS,SL_cm,1,5,0.5336326530612245,25,0.5775304000000006
+Scarus niger,1,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.48949357520786085,1,0.028882983000016793
+Scarus niger,1,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,7,0.7012439261418854,1,0.036242583999978706
+Scarus niger,1,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5300680272108843,1,0.039086879000024055
+Scarus niger,1,5,M4 - KNN + Exhaustive Search,SL_cm,1,5,0.4872925170068028,63,1.680536681000035
+Scarus niger,1,5,M5 - KNN + GBFS,SL_cm,1,5,0.4872925170068028,25,0.6056527880000431
+Scarus niger,2,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5333484504913075,1,0.023722487999975783
+Scarus niger,2,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,0.6891609977324263,1,0.024720500999933392
+Scarus niger,2,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.5322993197278912,1,0.02453927899989594
+Scarus niger,2,1,M4 - KNN + Exhaustive Search,SL_cm,1,5,0.5102040816326531,63,1.568557736999992
+Scarus niger,2,1,M5 - KNN + GBFS,SL_cm,1,5,0.5102040816326531,25,0.6180863810000119
+Scarus niger,2,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5279365079365078,1,0.026997272000016892
+Scarus niger,2,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,3,0.6658956916099773,1,0.024601662000009128
+Scarus niger,2,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5345124716553288,1,0.025650433000009798
+Scarus niger,2,2,M4 - KNN + Exhaustive Search,"SL_cm, FW_g, OL_mm",3,7,0.517725947521866,63,1.5927788360000932
+Scarus niger,2,2,M5 - KNN + GBFS,"SL_cm, FW_g, OL_mm",3,7,0.517725947521866,25,0.6562745730000188
+Scarus niger,2,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.4858352229780801,1,0.025069828000027883
+Scarus niger,2,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.6522751322751322,1,0.02537100200004261
+Scarus niger,2,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,7,0.5155879494655006,1,0.02664880700001504
+Scarus niger,2,3,M4 - KNN + Exhaustive Search,SL_cm,1,5,0.4708027210884354,63,1.5487738790000094
+Scarus niger,2,3,M5 - KNN + GBFS,SL_cm,1,5,0.4708027210884354,25,0.6095339299999978
+Scarus niger,2,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5269992441421012,1,0.02396073600004911
+Scarus niger,2,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,5,0.5880272108843538,1,0.024562002999914512
+Scarus niger,2,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,9,0.5286923658352229,1,0.02503692800007684
+Scarus niger,2,4,M4 - KNN + Exhaustive Search,"SL_cm, OL_mm",2,5,0.5074013605442178,63,1.579135464999922
+Scarus niger,2,4,M5 - KNN + GBFS,"SL_cm, OL_mm",2,5,0.5074013605442178,25,0.5742728539999007
+Scarus niger,2,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,9,0.5471655328798186,1,0.02689954499999203
+Scarus niger,2,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.724625850340136,1,0.025791495000021314
+Scarus niger,2,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.5567346938775509,1,0.02610686100001658
+Scarus niger,2,5,M4 - KNN + Exhaustive Search,SL_cm,1,5,0.513687074829932,63,1.5454051469999968
+Scarus niger,2,5,M5 - KNN + GBFS,SL_cm,1,5,0.513687074829932,25,0.6252240110000002
+Scarus rivulatus,1,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.28136752136752136,1,0.010807526000007783
+Scarus rivulatus,1,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.46638176638176626,1,0.011485026999935144
+Scarus rivulatus,1,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.3898461538461538,1,0.010980485999994016
+Scarus rivulatus,1,1,M4 - KNN + Exhaustive Search,"SL_cm, FW_g",2,3,0.2772649572649572,63,0.7038163929998973
+Scarus rivulatus,1,1,M5 - KNN + GBFS,"SL_cm, FW_g",2,3,0.2772649572649572,25,0.2717274810000845
+Scarus rivulatus,1,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.2892307692307693,1,0.010796929999969507
+Scarus rivulatus,1,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.5091168091168091,1,0.010645190999980514
+Scarus rivulatus,1,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.3858461538461539,1,0.010925183000040306
+Scarus rivulatus,1,2,M4 - KNN + Exhaustive Search,"SL_cm, FW_g",2,3,0.2803418803418804,63,0.6751350229999389
+Scarus rivulatus,1,2,M5 - KNN + GBFS,"SL_cm, FW_g",2,3,0.2803418803418804,25,0.30240555000000313
+Scarus rivulatus,1,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,5,0.3333333333333333,1,0.010846595999964848
+Scarus rivulatus,1,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.5626780626780626,1,0.011442523000027904
+Scarus rivulatus,1,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,3,0.4487179487179487,1,0.010926065000035123
+Scarus rivulatus,1,3,M4 - KNN + Exhaustive Search,"TL_cm, FW_g",2,3,0.31196581196581197,63,0.7142004909999287
+Scarus rivulatus,1,3,M5 - KNN + GBFS,"TL_cm, FW_g",2,3,0.31196581196581197,25,0.2677913890000809
+Scarus rivulatus,1,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.3333333333333333,1,0.010896118999994542
+Scarus rivulatus,1,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.6011396011396011,1,0.010866215000078228
+Scarus rivulatus,1,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.4435897435897436,1,0.011206667000010384
+Scarus rivulatus,1,4,M4 - KNN + Exhaustive Search,"SL_cm, FW_g",2,3,0.3247863247863248,63,0.6921270079999431
+Scarus rivulatus,1,4,M5 - KNN + GBFS,"SL_cm, FW_g",2,3,0.3247863247863248,25,0.2809253909999825
+Scarus rivulatus,1,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.3376068376068377,1,0.010910290999959216
+Scarus rivulatus,1,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.49002849002848997,1,0.011292276999938622
+Scarus rivulatus,1,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.33589743589743587,1,0.011067528000012317
+Scarus rivulatus,1,5,M4 - KNN + Exhaustive Search,"SL_cm, OL_mm",2,3,0.29914529914529914,63,0.6999929329999759
+Scarus rivulatus,1,5,M5 - KNN + GBFS,"SL_cm, OL_mm",2,3,0.29914529914529914,25,0.2825087789999543
+Scarus rivulatus,2,1,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.31572649572649575,1,0.010797109999998611
+Scarus rivulatus,2,1,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.49378917378917375,1,0.01080172800004675
+Scarus rivulatus,2,1,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.4016410256410257,1,0.011652759999947193
+Scarus rivulatus,2,1,M4 - KNN + Exhaustive Search,"SL_cm, TL_cm",2,3,0.315042735042735,63,0.693137141999955
+Scarus rivulatus,2,1,M5 - KNN + GBFS,"SL_cm, TL_cm",2,3,0.315042735042735,25,0.2948306700000103
+Scarus rivulatus,2,2,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.31982905982905985,1,0.01071602799993343
+Scarus rivulatus,2,2,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.49726495726495723,1,0.010751912000046104
+Scarus rivulatus,2,2,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.4047179487179487,1,0.01077336399998785
+Scarus rivulatus,2,2,M4 - KNN + Exhaustive Search,"TL_cm, FW_g",2,3,0.3114529914529914,63,0.6743487200000118
+Scarus rivulatus,2,2,M5 - KNN + GBFS,"TL_cm, FW_g",2,3,0.3114529914529914,25,0.2744984009999598
+Scarus rivulatus,2,3,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.31196581196581197,1,0.01109967599995798
+Scarus rivulatus,2,3,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.5242165242165243,1,0.010755157000062354
+Scarus rivulatus,2,3,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.3923076923076924,1,0.0110216489999857
+Scarus rivulatus,2,3,M4 - KNN + Exhaustive Search,"SL_cm, FW_g",2,3,0.30341880341880345,63,0.6950121380000382
+Scarus rivulatus,2,3,M5 - KNN + GBFS,"SL_cm, FW_g",2,3,0.30341880341880345,25,0.2966147780000483
+Scarus rivulatus,2,4,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.30769230769230765,1,0.011263923999990766
+Scarus rivulatus,2,4,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.5341880341880342,1,0.011247409000020525
+Scarus rivulatus,2,4,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.38461538461538464,1,0.010895217999973283
+Scarus rivulatus,2,4,M4 - KNN + Exhaustive Search,"SL_cm, FW_g",2,3,0.2991452991452992,63,0.7046128460000318
+Scarus rivulatus,2,4,M5 - KNN + GBFS,"SL_cm, FW_g",2,3,0.2991452991452992,25,0.28591573599999265
+Scarus rivulatus,2,5,M1 - Body-only KNN,"SL_cm, TL_cm, FW_g",3,3,0.27777777777777773,1,0.010991434000061417
+Scarus rivulatus,2,5,M2 - Otolith-only KNN,"OL_mm, OW_mm, OM_g",3,9,0.48005698005698,1,0.011876276999942093
+Scarus rivulatus,2,5,M3 - All-Feature KNN,"SL_cm, TL_cm, FW_g, OL_mm, OW_mm, OM_g",6,5,0.36923076923076925,1,0.011694572999999764
+Scarus rivulatus,2,5,M4 - KNN + Exhaustive Search,FW_g,1,3,0.2606837606837607,63,0.7173380410000618
+Scarus rivulatus,2,5,M5 - KNN + GBFS,FW_g,1,3,0.2606837606837607,25,0.2960396519999904
