@@ -1,5 +1,5 @@
 Repository_Path,Source_Artifact,Role,Bytes,SHA256
-02_Notebook/BioAge_DS170_Final.ipynb,FINAL PROJECT_ DS170_Scarus_Age_Estimation.ipynb,"Latest Drive notebook, unchanged bytes; all phases and saved outputs",2752457,252cb5b65e7a3d9a9f3fad5ecaf8607c6a82379084c1789eccc25f3fa25fd0d7
+02_Notebook/BioAge_DS170_Final.ipynb,BioAge_Final_Signed_2026-12-02.ipynb,"Signed Drive notebook; 40 code-cell sources match prior repository; student-reported live verification",2852301,df425f1d9d5dc5ae2a6536bb2afbd568680036fcddca7903696ea72e0bdfb48b
 01_Data/BioAge_Final_399.csv,BioAge_Final_399.csv,Canonical screened reference dataset,59953,0aec6767837f21ea4fc125fdcf579736c2ba48954ead0cf6b2d0dc5ab305fb8e
 05_Verification/Failure_Case_Results.csv,DS170_399_Final_Verified/Failure_Case_Results.csv,Earlier model robustness cases,680,62aab25f66e0b8126b6e196dbf580b0f846a15b161246c5c58cd34cc11b32474
 03_Results/Final_Best_Methods_Corrected.csv,DS170_399_Final_Verified/Final_Best_Methods_Corrected.csv,Final 399-specimen verified execution; timing fields refer to this saved run,825,eecdfdde7f851ff0a67bfbfcb9e534d298fc8e1046a141084bbdea159d5d162c

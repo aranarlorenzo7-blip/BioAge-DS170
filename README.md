@@ -10,11 +10,11 @@
 ## 1. Quick start (recommended: Google Colab)
 
 1. Download or clone this repository and extract it if supplied as a ZIP.
-2. Open [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook**, and select `02_Notebook/BioAge_DS170_Final.ipynb`. An existing notebook is also available at [the project Colab link](https://colab.research.google.com/drive/1OhHE3plER-Kf1wQD2-mKmCezOcBUu-Ux), subject to Drive access. The repository copy is the frozen reference version.
+2. Open [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook**, and select `02_Notebook/BioAge_DS170_Final.ipynb`. An existing notebook is also available at [the project Colab link](https://colab.research.google.com/drive/1OhHE3plER-Kf1wQD2-mKmCezOcBUu-Ux), subject to Drive access. The repository copy is the signed 2 December 2026 notebook.
 3. Connect to a **Python CPU runtime**. No GPU is necessary. The notebook uses NumPy, pandas, scikit-learn, Matplotlib and IPython. Colab provides `google.colab` for file upload and interactive callbacks.
 4. Run cells from the beginning in order (**Runtime → Run all** or sequential execution). When Section 3.0 prompts for a dataset, upload `01_Data/BioAge_Final_399.csv` without renaming it. The notebook expects that file in the runtime's current working directory. If it already exists, verify that it is the correct version before running.
 5. Allow Section 10.0 (repeated nested cross-validation) to finish before running the interpretation and deployment sections. For the interactive dashboard, run through Section 17.5 and then execute Section 17.6. If the runtime disconnects, rerun prerequisite cells. Section 17.7 is the fallback form.
-6. Run Section 18.1–18.4 for automated application verification. Section 18.5 records prior local browser tests; perform the live checks in Section 18.6 yourself. Do not treat saved outputs as proof of a new live run.
+6. Run Section 18.1–18.4 for automated application verification. Section 18.5 records prior local browser tests. Section 18.6 records the student’s 2 December 2026 self-attestation of eight live checks; Section 18.7 provides three synthetic demonstration queries and an audience-input check, still to be demonstrated. Do not treat saved outputs as proof of a new live run.
 
 Generated CSV and PNG files are written to the runtime's working directory. Download them before disconnecting. Archived files in this repository are preserved; do not mix outputs from different runs when discussing execution time.
 
@@ -82,7 +82,7 @@ A fresh local headless execution completed all 40 code cells (excluding only the
 | Path | Contents |
 |---|---|
 | `01_Data/` | Canonical screened dataset and data dictionary |
-| `02_Notebook/` | Frozen notebook, including saved outputs |
+| `02_Notebook/` | Signed notebook, including saved outputs |
 | `03_Results/` | Archived final comparison, biological and mathematical result CSVs |
 | `04_Figures/` | Archived result and verification figures |
 | `05_Verification/` | Deployment configurations, functional and robustness checks, verification evidence |
@@ -90,12 +90,12 @@ A fresh local headless execution completed all 40 code cells (excluding only the
 | `07_Presentation/` | Presentation preparation |
 | `tools/reproduce.py` | Optional local execution helper |
 | `requirements.txt` | Direct local Python dependencies |
-| `SOURCE_MANIFEST.csv` | Provenance and SHA-256 hashes for original staged files |
-| `REPOSITORY_INDEX.md` | Original 09.3 packaging audit |
+| `SOURCE_MANIFEST.csv` | Provenance and SHA-256 hashes for staged and revised files |
+| `REPOSITORY_INDEX.md` | Packaging audit and 2 December synchronization note |
 
 ## 6. Limitations and submission notes
 
-See Sections 11, 15, 16 and 18 of the notebook for failure cases, diagnostics, validation scope and system limitations. The recorded ages are reference labels rather than newly verified chronological ages. Internal cross-validation is not external validation. Before submission, confirm the student's live sign-off, verify data and image permissions, complete the student-authored report and contribution log, and accurately disclose AI assistance, including assistance with coding, verification and repository organization.
+See Sections 11, 15, 16 and 18 of the notebook for failure cases, diagnostics, validation scope and system limitations. The recorded ages are reference labels rather than newly verified chronological ages. Internal cross-validation is not external validation. The student’s Section 18.6 live sign-off has been recorded. Before submission, verify data and image permissions, obtain instructor clarification of the course authorship requirements, review the report and contribution log, and accurately disclose AI assistance, including coding, verification and repository organization. The 30 November reproduction audit refers to the original notebook at commit 5f45b31a1c4f090fefbc2d4f603368468a21839d; all 40 code-cell sources match the signed notebook, but this synchronization is not a fresh experimental run.
 
 ## 7. Sources
 
